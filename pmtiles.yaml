@@ -1,16 +1,12 @@
 project: pmtilesbr
 base_url: https://tiles.pmtiles.com.br/
 generated_at: '2026-07-28T01:26:26Z'
-object_count: 7912
+object_count: 7911
 objects:
 - key: custom/
   size: 0
   size_mb: 0.0
   last_modified: '2026-07-15T22:50:03.572Z'
-- key: custom/claro-coverage-2026-05-28.pmtiles
-  size: 12280321
-  size_mb: 11.711
-  last_modified: '2026-07-16T01:00:27.840Z'
 - key: geobr/
   size: 0
   size_mb: 0.0
